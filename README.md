@@ -55,7 +55,5 @@ Git Workflow
 Feature branch: feature/analysis
 
 The project was developed using multiple small commits, submitted through a Pull Request and merged into main.
-<<<<<<< HEAD
-Project Status: Employee analysis completed and documented.=======
-Project Status: Main branch documentation.
->>>>>>> main
+
+Project Status: Analysis completed on feature branch.
